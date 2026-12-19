@@ -1,0 +1,7 @@
+# The MATLAB scripts (hw1-hw5) need MATLAB R2020a+ with the Image Processing Toolbox.
+# This file only covers the Python version of HW3 (hw3/hw3_python_colab.ipynb):
+numpy
+scipy
+pandas
+matplotlib
+scikit-image
