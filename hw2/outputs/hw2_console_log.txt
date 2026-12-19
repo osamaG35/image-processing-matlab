@@ -1,0 +1,54 @@
+Keskin kenarlı : circuit.tif (280x272)
+Yumuşak geçişli: pout.tif (291x240)
+
+=========== PSNR (dB) ===========
+                              Noisy     Median    MeanSquare    MeanX1    Wiener
+                              ______    ______    __________    ______    ______
+
+    Strong | Gaussian         20.367    27.057      28.769      26.529    27.321
+    Strong | Speckle          23.098    28.204      31.107      28.898    27.963
+    Strong | Uniform          20.272    25.489      28.741      26.513     27.88
+    Strong | Salt & Pepper    18.011    37.804      26.551       24.36    20.259
+    Smooth | Gaussian         19.986    27.478      29.213        26.8    27.472
+    Smooth | Speckle          21.073    26.552      30.267      27.835    28.289
+    Smooth | Uniform          19.997    25.497      29.215      26.806    28.351
+    Smooth | Salt & Pepper    18.939     41.92      28.099      25.718    21.935
+
+=========== MSE ===========
+                                Noisy        Median      MeanSquare     MeanX1       Wiener  
+                              _________    __________    __________    _________    _________
+
+    Strong | Gaussian         0.0091888      0.001969     0.0013276    0.0022238    0.0018533
+    Strong | Speckle             0.0049      0.001512    0.00077502    0.0012888    0.0015985
+    Strong | Uniform          0.0093925     0.0028255     0.0013363    0.0022322    0.0016293
+    Strong | Salt & Pepper      0.01581     0.0001658     0.0022125    0.0036643    0.0094206
+    Smooth | Gaussian          0.010031     0.0017872     0.0011986    0.0020895      0.00179
+    Smooth | Speckle          0.0078111     0.0022121    0.00094039    0.0016464    0.0014828
+    Smooth | Uniform           0.010006     0.0028206     0.0011981    0.0020863    0.0014619
+    Smooth | Salt & Pepper     0.012768    6.4265e-05     0.0015492    0.0026805    0.0064044
+
+=========== Yüksek frekans enerji oranı (r > 0.5 Nyquist) ===========
+                              Original      Noisy      Median      MeanSquare     MeanX1      Wiener 
+                              _________    _______    _________    __________    ________    ________
+
+    Strong | Gaussian         0.0077814    0.18535     0.020976      0.01072     0.038742    0.024523
+    Strong | Speckle          0.0077814    0.10942     0.016797    0.0076178     0.022458    0.029356
+    Strong | Uniform          0.0077814    0.18708     0.027028     0.010753     0.038691    0.018814
+    Strong | Salt & Pepper    0.0077814    0.28052    0.0066876     0.015294     0.062696     0.17616
+    Smooth | Gaussian          0.011142    0.46578     0.067368      0.03523      0.13051    0.083236
+    Smooth | Speckle           0.011142    0.41676     0.077952     0.028805      0.10807    0.077537
+    Smooth | Uniform           0.011142    0.46203     0.090207      0.03441      0.12866     0.05603
+    Smooth | Salt & Pepper     0.011142    0.53521    0.0078313     0.045211      0.16812     0.34941
+
+=========== En yüksek PSNR veren filtre ===========
+Strong | Gaussian                -> Mean 3x3 Square  (28.77 dB)
+Strong | Speckle                 -> Mean 3x3 Square  (31.11 dB)
+Strong | Uniform                 -> Mean 3x3 Square  (28.74 dB)
+Strong | Salt & Pepper           -> Median 3x3       (37.80 dB)
+Smooth | Gaussian                -> Mean 3x3 Square  (29.21 dB)
+Smooth | Speckle                 -> Mean 3x3 Square  (30.27 dB)
+Smooth | Uniform                 -> Mean 3x3 Square  (29.21 dB)
+Smooth | Salt & Pepper           -> Median 3x3       (41.92 dB)
+
+Tüm çıktılar şu klasöre kaydedildi:
+  <script folder>\outputs
