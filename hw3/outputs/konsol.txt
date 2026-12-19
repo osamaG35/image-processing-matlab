@@ -1,0 +1,50 @@
+==================== SORU 1 ====================
+Kullanilan goruntu: office_4.jpg  (600 x 903)
+
+                Method                  Mean        Std      Entropy    BlackPct    WhitePct    Levels    StdDarkROI    StdBrightROI
+    _______________________________    _______    _______    _______    ________    ________    ______    __________    ____________
+
+    {'Original'                   }    0.41018    0.20856    7.5558      3.3723     0.38372      256       0.024094        0.15278  
+    {'Histogram equalization (HE)'}    0.50005     0.2897    7.2729     0.12292      1.1962      172       0.020282       0.098213  
+    {'Gamma = 0.5 (< 1)'          }    0.61164    0.18993    7.1582     0.12292     0.50628      192       0.057552       0.089557  
+    {'Gamma = 2.0 (> 1)'          }    0.21174    0.19428    6.9026      8.1041     0.28036      192      0.0053228        0.23159  
+    {'AHE (no clipping)'          }    0.51377     0.2623    7.9634     0.42691      0.7416      256        0.18445        0.28597  
+    {'CLAHE (ClipLimit = 0.01)'   }    0.46173    0.24628    7.8688     0.11517     0.23533      256       0.046021        0.28314  
+
+
+ROI boyutu: 120 x 120 piksel
+Karanlik ROI ortalamasi (orijinal): 0.011 | Parlak ROI ortalamasi (orijinal): 0.771
+
+==================== SORU 2 ====================
+Laplacian maskesi:
+     0     1     0
+     1    -4     1
+     0     1     0
+
+Cikarimli Laplacian icin esdeger maske:
+     0    -1     0
+    -1     5    -1
+     0    -1     0
+
+
+===== circuit.tif (280 x 272) =====
+f - Lap(f) ile tek maske arasindaki maks. fark: 2.22e-16
+Laplacian ciktisi araligi: [-0.310, 0.212], ortalama -0.0000 (DC kaybi)
+
+===== pout.tif (291 x 240) =====
+f - Lap(f) ile tek maske arasindaki maks. fark: 5.55e-16
+Laplacian ciktisi araligi: [-0.463, 0.400], ortalama -0.0000 (DC kaybi)
+
+         Image                  Method              MeanGrad    GradRatio     LapVar      FlatStd     ClipPct 
+    _______________    _________________________    ________    _________    _________    ________    ________
+
+    {'circuit.tif'}    {'Original'             }    0.25302           1       0.002603    0.034503           0
+    {'circuit.tif'}    {'Subtracting Laplacian'}    0.45944      1.8158       0.045266    0.078618    0.090599
+    {'circuit.tif'}    {'High-emphasis'        }    0.55262      2.1841        0.01581    0.065376      6.8855
+    {'pout.tif'   }    {'Original'             }    0.10065           1      0.0009338    0.022683           0
+    {'pout.tif'   }    {'Subtracting Laplacian'}    0.19518      1.9391       0.021265    0.037431    0.060137
+    {'pout.tif'   }    {'High-emphasis'        }     0.2216      2.2016      0.0057212     0.03669     0.27491
+
+MeanGrad: ortalama Sobel gradyan buyuklugu | GradRatio: orijinale orani
+LapVar: Laplacian varyansi (keskinlik) | FlatStd: en duz bolgede std (gurultu/doku yukselmesi)
+ClipPct: [0,1] disina tasan (kirpilan) piksel yuzdesi
