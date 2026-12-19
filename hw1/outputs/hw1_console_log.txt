@@ -1,0 +1,16 @@
+--- Histogram Verileri ---
+Piksel Değeri: 150, Miktar: 22183 adet
+Piksel Değeri: 155, Miktar: 317 adet
+--------------------------
+
+--- Kontrast Verileri ---
+Ön plan (f): 155, Arka plan (b): 150
+Eşzamanlı Kontrast C Normalize Kontrast 0.016393
+Eşzamanlı Kontrast C1 Simultaneous 0.033333
+-------------------------
+
+--- Entropi ---
+Shannon Entropisi: 0.106819 bit/piksel
+---------------
+
+Figürler kaydedildi: <script folder>\outputs
